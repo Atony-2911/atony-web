@@ -1,0 +1,120 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+/* CONTAINER */
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+/* TOPBAR */
+.topbar {
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.topbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.topbar .left,
+.topbar .right {
+  display: flex;
+  align-items: center;
+}
+
+.topbar .right {
+  gap: 20px;
+}
+
+.topbar img {
+  width: 18px;
+  margin-right: 5px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* HEADER */
+.header {
+  background: #f4f5ef;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+/* LOGO */
+.logo img {
+  height: 50px;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  gap: 40px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* SEARCH */
+.search {
+  display: flex;
+  align-items: center;
+  border: 1px solid #999;
+  padding: 5px 10px;
+  gap: 5px;
+}
+
+.search img {
+  width: 16px;
+}
+
+.search input {
+  border: none;
+  outline: none;
+}
+
+/* PROMO */
+.promo {
+  background: #615b5b;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.hero img {
+  width: 1000px;   /* chỉnh giống Figma */
+  max-width: 100%;
+}
